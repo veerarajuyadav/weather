@@ -53,7 +53,7 @@
         var apikey="4747e2c7596f7d41e2f5a89c149d2b60a9"
         form.addEventListener("submit",(e)=>{
             e.preventDefault()
-            var apiurl=`https://api.openweathermap.org/data/2.5/weather?q=${cityName.value}&appid=${apikey}&units=metric` 
+            var apiurl=`https://api.openweathermap.org/data/2.5/weather?q=${cityName.value}&appid=${apikey}&units=metric`
             fetch(apiurl)
                 .then((res)=>{
                     //console.log(res)
